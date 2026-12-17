@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.17
+transformers>=4.40
+numpy
+scipy
+tqdm
+matplotlib
+gradio>=4.0
